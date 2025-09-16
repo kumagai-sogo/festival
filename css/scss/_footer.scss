@@ -1,0 +1,62 @@
+/* footer */
+footer {
+    .footer_sns {
+        padding: calc(16 / var(--view-size) * 100vw) 0;
+        background-color: #F7F4F4;
+        .footer_sns_icon {
+            width: calc(36 / var(--view-size) * 100vw);
+            margin-right: calc(16 / var(--view-size) * 100vw);
+            &:last-child {
+                margin-right: 0;
+            }
+        }
+    }
+
+    .footer_cta {
+        background-color: #60D0EA;
+        padding: calc(20 / var(--view-size) * 100vw) 0;
+        @include tab {
+            padding-bottom: calc(80 / var(--view-size) * 100vw);
+        }
+        .footer_cta_link {
+            width: calc(160 / var(--view-size) * 100vw);
+            border-radius: calc(64 / var(--view-size) * 100vw);
+            border: calc(1 / var(--view-size) * 100vw) solid #fff;
+            color: #fff;
+            position: relative;
+            padding: calc(8 / var(--view-size) * 100vw) 0;
+            padding-left: calc(45 / var(--view-size) * 100vw);
+            font-size: calc(14 / var(--view-size) * 100vw);
+            &::before {
+                content: "";
+                position: absolute;
+                width: calc(16 / var(--view-size) * 100vw);
+                height: calc(16 / var(--view-size) * 100vw);
+                top: 50%;
+                left: calc(22 / var(--view-size) * 100vw);
+                transform: translateY(-50%);
+            }
+            &.footer_cta_link_contact {
+                &::before {
+                    background: url(../images/icon_contact.png) center / cover no-repeat;
+                    width: calc(16 / var(--view-size) * 100vw);
+                    height: calc(16 / var(--view-size) * 100vw);
+                }
+            }
+            &.footer_cta_link_tel {
+                &::before {
+                    background: url(../images/icon_tel.png) center / cover no-repeat;
+                    width: calc(16 / var(--view-size) * 100vw);
+                    height: calc(16 / var(--view-size) * 100vw);
+                }
+
+            }
+        }
+        .footer_cta_text {
+            text-align: center;
+            font-size: calc(14 / var(--view-size) * 100vw);
+            color: #fff;
+            margin-top: calc(8 / var(--view-size) * 100vw);
+        }
+    }
+}

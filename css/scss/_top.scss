@@ -1,0 +1,496 @@
+.mv {
+    position: relative;
+    background: url(../images/mv_bg.jpg) top / cover no-repeat;
+    padding-top: calc(20 / var(--view-size) * 100vw);
+    padding-bottom: calc(64 / var(--view-size) * 100vw);
+    .mv_img {
+        margin-bottom: calc(40 / var(--view-size) * 100vw);
+    }
+    .mv_textarea {
+        width: calc(320 / var(--view-size) * 100vw);
+        margin: 0 auto calc(32 / var(--view-size) * 100vw);
+        background-color: $vw_dark_blue;
+        padding: calc(2 / var(--view-size) * 100vw) 0;
+        border-radius: calc(32 / var(--view-size) * 100vw);
+        .mv_text {
+            color: #fff;
+            text-align: center;
+            font-weight: bold;
+        }
+    }
+    .mv_cars {
+        width: 100%;
+        z-index: 1000;
+        .mv_car {
+            margin: 0 calc(12 / var(--view-size) * 100vw);
+        }
+    }
+}
+
+.about {
+    position: relative;
+    padding-top: calc(110 / var(--view-size) * 100vw);
+    background-color: #F7F4F4;
+    .about_img {
+      width: calc(375 / var(--view-size) * 100vw);
+      position: absolute;
+      top: calc(-72 / var(--view-size) * 100vw);
+      left: 0;
+      z-index: 7000;
+    }
+    .about_text {
+        font-size: calc(14 / var(--view-size) * 100vw);
+        margin-bottom: calc(20 / var(--view-size) * 100vw);
+    }
+    .about_thankyou {
+        margin-bottom: calc(32 / var(--view-size) * 100vw);
+        img {
+            width: calc(200 / var(--view-size) * 100vw);
+            margin: 0 auto;
+            display: block;
+        }
+        .about_thankyou_text {
+            margin-top: calc(28 / var(--view-size) * 100vw);
+            font-size: calc(20 / var(--view-size) * 100vw);
+            color: $blue_01;
+            text-align: center;
+            font-weight: bold;
+        }
+    }
+    .about_thankyou_jinbutu {
+        width: calc(240 / var(--view-size) * 100vw);
+        margin: 0 auto;
+    }
+}
+
+.event {
+    background-color: $yellow_01;
+    padding: calc(36 / var(--view-size) * 100vw) 0;
+    .event_table {
+        margin-bottom: calc(20 / var(--view-size) * 100vw);
+        .event_item {
+            margin-bottom: calc(14 / var(--view-size) * 100vw);
+            &:last-child {
+                margin-bottom: 0;
+            }
+            .event_item_name {
+                font-size: calc(14 / var(--view-size) * 100vw);
+                width: calc(80 / var(--view-size) * 100vw);
+                background-color: $orange_01;
+                padding: calc(2 / var(--view-size) * 100vw) 0;
+                text-align: center;
+                color: #fff;
+                border-radius: calc(6 / var(--view-size) * 100vw) 0 0 calc(6 / var(--view-size) * 100vw);
+            }
+            .event_item_text {
+                font-size: calc(14 / var(--view-size) * 100vw);
+                width: calc(252 / var(--view-size) * 100vw);
+                line-height: 1.6;
+            }
+        }
+    }
+    .event_map {
+        background-color: #fff;
+        border-radius: calc(16 / var(--view-size) * 100vw);
+        padding: calc(20 / var(--view-size) * 100vw) calc(2 / var(--view-size) * 100vw);
+    }
+}
+
+.stage {
+    padding: calc(36 / var(--view-size) * 100vw) 0 0;
+    background-color: #F7F4F4;
+    background-image: url(../images/stage_bg.png);
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    .stage_cont {
+        .stage_group {
+            margin-bottom: calc(12 / var(--view-size) * 100vw);
+            &:last-child {
+                margin-bottom: 0;
+            }
+            .stage_item {
+                width: 48%;
+                margin-bottom: calc(14 / var(--view-size) * 100vw);
+                .stage_item_img {
+                    img {
+                        border-radius: calc(8 / var(--view-size) * 100vw);
+                    }
+                }
+                .stage_item_text {
+                    margin-top: calc(6 / var(--view-size) * 100vw);
+                    color: $orange_01;
+                    font-weight: bold;
+                }
+            }
+        }
+    }
+}
+
+.zone {
+    padding: calc(36 / var(--view-size) * 100vw) 0 0;
+    background-color: $yellow_01;
+    position: relative;
+    &.zone_workshop {
+        padding-bottom: calc(36 / var(--view-size) * 100vw);
+    }
+    .zone_text {
+        text-align: center;
+        margin-bottom: calc(24 / var(--view-size) * 100vw);
+        font-size: calc(14 / var(--view-size) * 100vw);
+        color: #fff;
+    }
+    .zone_item {
+        margin-bottom: calc(14 / var(--view-size) * 100vw);
+        width: 48%;
+        &:first-child {
+            .zone_item_text {
+                @include tab {
+                    white-space: nowrap;
+                }
+            }
+        }
+        &:last-child {
+            margin-bottom: 0;
+        }
+        .zone_item_img {
+            margin-bottom: calc(6 / var(--view-size) * 100vw);
+        }
+        .zone_item_text {
+            font-size: calc(14 / var(--view-size) * 100vw);
+            color: #fff;
+        }
+        .zone_item_text_modal {
+            display: none;
+        }
+    }
+    .zone_cont_02 {
+        .zone_item {
+            width: 100%;
+            .zone_item_img {
+                width: calc(170 / var(--view-size) * 100vw);
+            }
+            .zone_item_textarea {
+                width: calc(160 / var(--view-size) * 100vw);
+                color: #fff;
+                .zone_item_ttl {
+                    font-size: calc(16 / var(--view-size) * 100vw);
+                    margin-bottom: calc(7 / var(--view-size) * 100vw);
+                }
+                .zone_item_text {
+                    white-space: wrap;
+                }
+            }
+        }
+    }
+    &.zone_active {
+        background-color: $pink_01;
+        background-image: url(../images/zone_active_bg.png);
+        background-size: cover;
+        background-position: top;
+        background-repeat: no-repeat;
+        .comming_soon {
+            .comming_soon_img {
+                width: calc(100 / var(--view-size) * 100vw);
+            }
+        }
+    }
+    &.zone_hands {
+        background-color: $purple_01;
+        background-image: url(../images/zone_hands_bg.png);
+        background-size: cover;
+        background-position: top;
+        background-repeat: no-repeat;
+        .comming_soon {
+            .comming_soon_img {
+                width: calc(100 / var(--view-size) * 100vw);
+            }
+        }
+    }
+    &.zone_workshop {
+        background-color: $blue_02;
+        .comming_soon {
+            .comming_soon_img {
+                width: calc(100 / var(--view-size) * 100vw);
+            }
+        }
+    }
+}
+
+.shop {
+    padding: calc(36 / var(--view-size) * 100vw) 0 0;
+    background-color: $green_01;
+    background-image: url(../images/shop_bg.png);
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    .shop_cont {
+        .shop_item {
+            margin-bottom: calc(22 / var(--view-size) * 100vw);
+            &:last-child {
+                margin-bottom: 0;
+            }
+            .shop_item_img {
+                margin-bottom: calc(8 / var(--view-size) * 100vw);
+                img {
+                    border-radius: calc(16 / var(--view-size) * 100vw);
+                }
+            }
+            .shop_item_text {
+                font-size: calc(14 / var(--view-size) * 100vw);
+                color: #fff;
+                font-weight: bold;
+            }
+        }
+    }
+    .shop_thanks {
+        margin-top: calc(16 / var(--view-size) * 100vw);
+        .shop_thanks_text {
+            font-size: calc(24 / var(--view-size) * 100vw);
+            color: #fff;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: calc(40 / var(--view-size) * 100vw);
+        }
+    }
+    .shop_thanks_img {
+        width: calc(280 / var(--view-size) * 100vw);
+        margin: 0 auto;
+    }
+}
+
+.photo {
+    padding: calc(36 / var(--view-size) * 100vw) 0;
+    background-color: $green_02;
+    color: #fff;
+    .photo_text {
+        text-align: center;
+        margin-bottom: calc(20 / var(--view-size) * 100vw);
+        font-size: calc(14 / var(--view-size) * 100vw);
+    }
+    .photo_cont {
+        .photo_item {
+            margin-bottom: calc(36 / var(--view-size) * 100vw);
+            &:last-child {
+                margin-bottom: 0;
+            }
+            .photo_item_ttl_wrap {
+                text-align: center;
+                .photo_item_ttl {
+                    font-size: calc(14 / var(--view-size) * 100vw);
+                    color: #fff;
+                    margin-bottom: calc(16 / var(--view-size) * 100vw);
+                }
+            }
+            .photo_item_img {
+                margin-bottom: calc(16 / var(--view-size) * 100vw);
+            }
+            .photo_item_info {
+                .photo_item_name {
+                    font-size: calc(20 / var(--view-size) * 100vw);
+                    margin-bottom: calc(4 / var(--view-size) * 100vw);
+                }
+            }
+        }
+    }
+
+    .comming_soon {
+        margin-top: calc(30 / var(--view-size) * 100vw);
+        .comming_soon_textarea {
+            width: 100%;
+            color: $yellow_01 ;
+        }
+    }
+}
+
+.access {
+    padding: calc(36 / var(--view-size) * 100vw) 0 calc(40 / var(--view-size) * 100vw);
+    background-color: #F7F4F4;
+    .access_group {
+        margin-bottom: calc(24 / var(--view-size) * 100vw);
+        &:last-child {
+            margin-bottom: 0;
+        }
+        .access_ttl {
+            color: $blue_01;
+            font-size: calc(36 / var(--view-size) * 100vw);
+            margin-bottom: calc(16 / var(--view-size) * 100vw);
+            line-height: 1.2;
+        }
+        .access_iframe {
+            margin-bottom: calc(16 / var(--view-size) * 100vw);
+            iframe {
+                border-radius: calc(16 / var(--view-size) * 100vw);
+                height: calc(280 / var(--view-size) * 100vw);
+            }
+        }
+        .access_map {
+            .access_map_name {
+                width: calc(80 / var(--view-size) * 100vw);
+                background-color: $blue_01;
+                color: #fff;
+                text-align: center;
+                padding: calc(4 / var(--view-size) * 100vw) 0;
+                border-radius: calc(6 / var(--view-size) * 100vw) calc(6 / var(--view-size) * 100vw) 0 0;
+                margin-bottom: calc(4 / var(--view-size) * 100vw);
+                font-size: calc(14 / var(--view-size) * 100vw);
+                font-weight: bold;
+            }
+            .access_map_text {
+                font-size: calc(14 / var(--view-size) * 100vw);
+                margin-bottom: calc(12 / var(--view-size) * 100vw);
+            }
+            .access_map_img {
+                margin-bottom: calc(8 / var(--view-size) * 100vw);
+                img {
+                    border-radius: calc(16 / var(--view-size) * 100vw);
+                }
+            }
+        }
+    }
+}
+
+.caption {
+    padding: calc(36 / var(--view-size) * 100vw) 0;
+    background-color: #fff;
+    .caption_ttl {
+        font-size: calc(36 / var(--view-size) * 100vw);
+        color: $orange_01;
+        margin-bottom: calc(16 / var(--view-size) * 100vw);
+        line-height: 1.2;
+    }
+    .caption_list {
+        li {
+            font-size: calc(14 / var(--view-size) * 100vw);
+            position: relative;
+            padding-left: calc(18 / var(--view-size) * 100vw);
+            &::before {
+                content: "";
+                position: absolute;
+                width: calc(10 / var(--view-size) * 100vw);
+                height: calc(10 / var(--view-size) * 100vw);
+                background-color: $orange_01;
+                border-radius: 50%;
+                left: 0;
+                top: calc(10 / var(--view-size) * 100vw);
+            }
+        }
+    }
+}
+
+/* Lightbox Modal Styles */
+.lightbox-modal {
+    display: none;
+    position: fixed;
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(28,166,213,.95);
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.lightbox-content {
+    position: relative;
+    margin: auto;
+    padding: 0;
+    width: 90%;
+    max-width: 320px;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: calc(-60 / var(--view-size) * 100vw);
+    right: 0;
+    color: #fff;
+    font-size: calc(40 / var(--view-size) * 100vw);
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 10001;
+    transition: opacity 0.3s ease;
+    
+    &:hover {
+        opacity: 0.7;
+    }
+}
+
+#lightbox-image {
+    max-width: 100%;
+    width: calc(240 / var(--view-size) * 100vw);
+    margin: 0 auto;
+    border-radius: calc(8 / var(--view-size) * 100vw);
+}
+
+.lightbox-caption {
+    margin-top: calc(20 / var(--view-size) * 100vw);
+    color: #fff;
+    p {
+        font-size: calc(18 / var(--view-size) * 100vw);
+        font-weight: bold;
+        margin: 0;
+        
+        &#lightbox-caption-modal {
+            font-size: calc(16 / var(--view-size) * 100vw);
+            font-weight: normal;
+            margin-top: calc(8 / var(--view-size) * 100vw);
+            text-align: left;
+            @include tab {
+                font-size: calc(14 / var(--view-size) * 100vw);
+            }
+        }
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* 画像にホバー効果を追加 */
+.stage_item_img,
+.zone_workshop .zone_item_img {
+    cursor: pointer;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    position: relative;
+    
+    &:hover {
+        transform: scale(1.05);
+        opacity: 0.9;
+    }
+    
+    img {
+        transition: transform 0.3s ease;
+    }
+    
+    /* スマホ版で虫眼鏡アイコンを表示 */
+    &::after {
+        content: "\f002"; /* Font Awesome search icon */
+        font-family: "Font Awesome 6 Free";
+        font-weight: 900;
+        position: absolute;
+        bottom: calc(8 / var(--view-size) * 100vw);
+        right: calc(8 / var(--view-size) * 100vw);
+        width: calc(24 / var(--view-size) * 100vw);
+        height: calc(24 / var(--view-size) * 100vw);
+        background-color: rgba(0, 0, 0, 0.6);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: calc(10 / var(--view-size) * 100vw);
+        color: #fff;
+        z-index: 10;
+        transition: all 0.3s ease;
+
+    }
+    
+    /* ホバー時の虫眼鏡アイコン効果 */
+    &:hover::after {
+        background-color: rgba(0, 0, 0, 0.8);
+        transform: scale(1.1);
+    }
+}
